@@ -2,6 +2,11 @@
 
 REST API built with **FastAPI**, **SQLAlchemy 2.0** and **PostgreSQL**. Users register, log in (JWT) and manage their own tasks, with filtering, search and pagination.
 
+
+**Live demo:** https://task-manager-api-juan.onrender.com/docs
+> Hosted on Render's free tier: the first request after inactivity can take a minute while the service wakes up. Demo data may be reset when the service restarts.
+
+
 ## Features
 - JWT authentication (OAuth2 password flow) with salted PBKDF2 password hashing
 - Full CRUD for tasks, scoped per user (users can never see each other's data)
